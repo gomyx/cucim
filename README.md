@@ -106,3 +106,11 @@ Findings go to stdout, diagnostics to stderr. Output is ordered and reproducible
 ## History
 
 - v0.1.0: initial tagged release.
+
+## Docs files
+
+- https://raw.githubusercontent.com/gomyx/cucim/main/docs/labov.md
+- https://raw.githubusercontent.com/gomyx/cucim/main/docs/sebis.md
+- https://raw.githubusercontent.com/fehoz/ceqap/main/docs/rafiz.md
+- https://raw.githubusercontent.com/fehoz/cojoz/main/docs/nugut.md
+- https://raw.githubusercontent.com/fehoz/vajaw/main/docs/tebev.md
